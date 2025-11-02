@@ -1,0 +1,6 @@
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\bin\Debug\Entidades.dll
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\bin\Debug\Entidades.pdb
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\obj\Debug\Entidades.csproj.AssemblyReference.cache
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\obj\Debug\Entidades.csproj.CoreCompileInputs.cache
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\obj\Debug\Entidades.dll
+C:\Users\gonza\source\repos\ProyectoPrograII\Entidades\obj\Debug\Entidades.pdb
